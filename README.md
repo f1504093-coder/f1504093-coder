@@ -147,3 +147,10 @@ Hi! I'm **Firdosiya**, an aspiring AWS DevOps Engineer passionate about cloud co
 
 </div>
 
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/f1504093-coder/f1504093-coder/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>
