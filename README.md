@@ -53,8 +53,6 @@ Hi! I'm **Firdosiya**, an aspiring AWS DevOps Engineer passionate about cloud co
 
 ---
 
-## 🚀 Featured DevOps Projects
-
 ## 🚀 My DevOps Projects
 
 ### 01. Automated AWS EC2 Provisioning & Nginx Deployment
@@ -106,11 +104,14 @@ Hi! I'm **Firdosiya**, an aspiring AWS DevOps Engineer passionate about cloud co
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7B2FF7" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?
+ username=f1504093-coder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7B2FF7" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?
+ username=f1504093-coder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" />
+<img src="https://streak-stats.demolab.com?
+ user=f1504093-coder&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" />
 
 </div>
 
@@ -120,7 +121,7 @@ Hi! I'm **Firdosiya**, an aspiring AWS DevOps Engineer passionate about cloud co
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/f1504093-coder/f1504093-coder/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
 </div>
 
